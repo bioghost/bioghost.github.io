@@ -1,0 +1,33 @@
+#landing {
+    height: 100vh;
+
+    background-image: url("/assets/img/background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    background-color: rgba(0,0,0,0.6);
+    background-blend-mode: overlay;
+}
+
+nav {
+    height: 10vh;
+}
+
+#CTA {
+    height: 90vh;
+}
+
+#About, #Portofolio, #Skill {
+    min-height: 100vh;
+}
+
+.container {
+    height:auto;
+    width:80%;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#About .container {
+    height:25%;
+}
